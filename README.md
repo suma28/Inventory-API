@@ -14,14 +14,14 @@ Migration Approach
 The migration followed Selection → Investigation → Implementation → Evaluation framework with a gradual, gate-controlled traffic rollout.
 Task	Time Spent:
 
-Build Knowledge — Rust Language	5 days on Rust syntax, ownership model, lifetimes, and memory safety concepts
-Build Knowledge — Rust Framework	20 days	AI-guided exploration of async Rust ecosystem (Tokio, Axum) and idiomatic Rust patterns
-Coding in Rust 15 days	AI used for boilerplate generation, idiomatic patterns and inline code suggestions
-Understand the Codebase	6 days	AI-assisted code navigation and summarization dramatically cut onboarding time into the existing Java codebase
-Debugging and bug fix	12 days	Covered a bug fix and performance analysis, AI helped trace root causes and interpret profiling data faster
-Rollout	12 days	Standard gate-controlled rollout process no AI intervention needed
-Rust Meetings / Discussions	4 days and cross-functional discussions
-output : ~45% reduction in engineering time directly attributable to AI assistance
+- Build Knowledge — Rust Language (5 days): Learning Rust syntax, ownership model, lifetimes, and memory safety concepts.
+- Build Knowledge — Rust Framework (20 days): AI-guided exploration of the async Rust ecosystem (Tokio, Axum) and idiomatic Rust patterns.
+- Coding in Rust (15 days): AI used for boilerplate generation, idiomatic patterns, and inline code suggestions.
+- Understand the Codebase (6 days): AI-assisted code navigation and summarization significantly reduced onboarding time into the existing Java codebase.
+- Debugging and Bug Fix (12 days): Covered bug fixes and performance analysis; AI helped trace root causes and interpret profiling data faster.
+- Rollout (12 days): Standard gate-controlled rollout process with no AI intervention needed.
+- Rust Meetings / Discussions (4 days): Team alignment and cross-functional discussions.
+Outcome: ~45% reduction in engineering time directly attributable to AI assistance.
 
 Traffic Rollout:
 Service Mesh Traffic Shifting used to route the traffic from java to rust
