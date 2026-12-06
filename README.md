@@ -26,11 +26,10 @@ output : ~45% reduction in engineering time directly attributable to AI assistan
 Traffic Rollout:
 Service Mesh Traffic Shifting used to route the traffic from java to rust
 
-Performance Comparison
-Metric	                Java	               Rust
-Response Time (p99)	    9.5 ms	             9.5 ms
-TPS / pod	              1000	               2000
-Application CPU Usage	  8	                   8
-Istio CPU Usage	        2	                   3
-Memory Usage	          36G	                 15G
+Performance Comparison (Java vs. Rust)
+- Response Time (P99): Java – 9.5 ms, Rust – 9.5 ms
+- TPS / pod: Java – 1000, Rust – 2000
+- Application CPU Usage: Java – 8, Rust – 8
+- Istio CPU Usage: Java – 2, Rust – 3
+- Memory Usage: Java – 36G, Rust – 15G
 
