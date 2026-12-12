@@ -1,8 +1,8 @@
 # Inventory-API Migration from Java to Rust
-Overview
+Overview:
 The oasis-api-glass-flash-lookup service has been successfully migrated from Java to Rust as part of the cost-saving initiative, targeting reduced CPU and memory consumption in a high-QPS lookup service. The migration delivered over $1.05 Million yearly in WCNP infrastructure savings (a 45% cost reduction) with response success rate holding at 100% and P99/P999 latency unchanged compared to the Java baseline.
 
-Background & Motivation
+Background & Motivation:
 Oasis-api-glass-flash-lookup executes a fast real time availability check to prune the item set before search ranking. This service handles a high-volume regular traffic load of 600K TPS under a SLA of 35ms.Rust's low-overhead execution model and stronger memory efficiency can reduce CPU consumption and minimize GC-driven latency variance.
 The Flash Lookup API was selected as a prime migration candidate because:
 1. High QPS with a predominantly compute-bound request path
@@ -10,7 +10,7 @@ The Flash Lookup API was selected as a prime migration candidate because:
 3. High combined CPU + memory WCNP cost
 4. Contained and testable business logic suitable for a Rust rewrite
 
-Migration Approach
+Migration Approach:
 The migration followed Selection → Investigation → Implementation → Evaluation framework with a gradual, gate-controlled traffic rollout.
 Task	Time Spent:
 
@@ -26,7 +26,7 @@ Outcome: ~45% reduction in engineering time directly attributable to AI assistan
 Traffic Rollout:
 Service Mesh Traffic Shifting used to route the traffic from java to rust
 
-Performance Comparison (Java vs. Rust)
+Performance Comparison (Java vs. Rust):
 - Response Time (P99): Java – 9.5 ms, Rust – 9.5 ms
 - TPS / pod: Java – 1000, Rust – 2000
 - Application CPU Usage: Java – 8, Rust – 8
